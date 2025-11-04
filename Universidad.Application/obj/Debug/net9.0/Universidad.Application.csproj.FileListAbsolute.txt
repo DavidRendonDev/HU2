@@ -1,0 +1,15 @@
+/home/ders/Escritorio/HU2/Universidad.Application/bin/Debug/net9.0/Universidad.Application.deps.json
+/home/ders/Escritorio/HU2/Universidad.Application/bin/Debug/net9.0/Universidad.Application.dll
+/home/ders/Escritorio/HU2/Universidad.Application/bin/Debug/net9.0/Universidad.Application.pdb
+/home/ders/Escritorio/HU2/Universidad.Application/bin/Debug/net9.0/Universidad.Domain.dll
+/home/ders/Escritorio/HU2/Universidad.Application/bin/Debug/net9.0/Universidad.Domain.pdb
+/home/ders/Escritorio/HU2/Universidad.Application/obj/Debug/net9.0/Universidad.Application.csproj.AssemblyReference.cache
+/home/ders/Escritorio/HU2/Universidad.Application/obj/Debug/net9.0/Universidad.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/ders/Escritorio/HU2/Universidad.Application/obj/Debug/net9.0/Universidad.Application.AssemblyInfoInputs.cache
+/home/ders/Escritorio/HU2/Universidad.Application/obj/Debug/net9.0/Universidad.Application.AssemblyInfo.cs
+/home/ders/Escritorio/HU2/Universidad.Application/obj/Debug/net9.0/Universidad.Application.csproj.CoreCompileInputs.cache
+/home/ders/Escritorio/HU2/Universidad.Application/obj/Debug/net9.0/Universi.793E529C.Up2Date
+/home/ders/Escritorio/HU2/Universidad.Application/obj/Debug/net9.0/Universidad.Application.dll
+/home/ders/Escritorio/HU2/Universidad.Application/obj/Debug/net9.0/refint/Universidad.Application.dll
+/home/ders/Escritorio/HU2/Universidad.Application/obj/Debug/net9.0/Universidad.Application.pdb
+/home/ders/Escritorio/HU2/Universidad.Application/obj/Debug/net9.0/ref/Universidad.Application.dll

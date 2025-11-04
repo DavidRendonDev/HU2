@@ -1,0 +1,17 @@
+/home/ders/Escritorio/HU2/Universidad.Infrastructure/bin/Debug/net9.0/Universidad.Infrastructure.deps.json
+/home/ders/Escritorio/HU2/Universidad.Infrastructure/bin/Debug/net9.0/Universidad.Infrastructure.runtimeconfig.json
+/home/ders/Escritorio/HU2/Universidad.Infrastructure/bin/Debug/net9.0/Universidad.Infrastructure.dll
+/home/ders/Escritorio/HU2/Universidad.Infrastructure/bin/Debug/net9.0/Universidad.Infrastructure.pdb
+/home/ders/Escritorio/HU2/Universidad.Infrastructure/bin/Debug/net9.0/Universidad.Domain.dll
+/home/ders/Escritorio/HU2/Universidad.Infrastructure/bin/Debug/net9.0/Universidad.Domain.pdb
+/home/ders/Escritorio/HU2/Universidad.Infrastructure/obj/Debug/net9.0/Universidad.Infrastructure.csproj.AssemblyReference.cache
+/home/ders/Escritorio/HU2/Universidad.Infrastructure/obj/Debug/net9.0/Universidad.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/ders/Escritorio/HU2/Universidad.Infrastructure/obj/Debug/net9.0/Universidad.Infrastructure.AssemblyInfoInputs.cache
+/home/ders/Escritorio/HU2/Universidad.Infrastructure/obj/Debug/net9.0/Universidad.Infrastructure.AssemblyInfo.cs
+/home/ders/Escritorio/HU2/Universidad.Infrastructure/obj/Debug/net9.0/Universidad.Infrastructure.csproj.CoreCompileInputs.cache
+/home/ders/Escritorio/HU2/Universidad.Infrastructure/obj/Debug/net9.0/Universi.74ECD23B.Up2Date
+/home/ders/Escritorio/HU2/Universidad.Infrastructure/obj/Debug/net9.0/Universidad.Infrastructure.dll
+/home/ders/Escritorio/HU2/Universidad.Infrastructure/obj/Debug/net9.0/refint/Universidad.Infrastructure.dll
+/home/ders/Escritorio/HU2/Universidad.Infrastructure/obj/Debug/net9.0/Universidad.Infrastructure.pdb
+/home/ders/Escritorio/HU2/Universidad.Infrastructure/obj/Debug/net9.0/Universidad.Infrastructure.genruntimeconfig.cache
+/home/ders/Escritorio/HU2/Universidad.Infrastructure/obj/Debug/net9.0/ref/Universidad.Infrastructure.dll
